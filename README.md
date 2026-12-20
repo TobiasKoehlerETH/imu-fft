@@ -48,7 +48,7 @@ src-tauri/target/release/imu-fft.exe
 The installed app checks GitHub Releases for a signed Tauri updater manifest at startup:
 
 ```text
-https://github.com/TobiasKoehlerETH/imu-fft/releases/latest/download/latest.json
+https://github.com/tobiask27/imu-fft/releases/latest/download/latest.json
 ```
 
 The updater signing private key was generated outside the repository at:
